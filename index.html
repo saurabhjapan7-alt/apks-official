@@ -2,448 +2,347 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>APKs Official by रफ्तार | Android Apps & Games</title>
+<title>APKs Official by रफ्तार | Android Apps & Games</title>
+<meta name="description" content="APKs Official by रफ्तार - Download Android apps and games. Discover FIRECUT video editor and more Android apps.">
+<meta name="application-name" content="APKs Official">
+<meta name="author" content="APKs Official by रफ्तार">
+<meta name="robots" content="index, follow">
 
-  <meta name="description" content="APKs Official by रफ्तार - Download Android apps, games, tools and entertainment apps.">
-  <meta name="application-name" content="APKs Official by रफ्तार">
-  <meta name="author" content="APKs Official by रफ्तार">
-  <meta name="robots" content="index, follow">
+<link rel="canonical" href="https://saurabhjapan7-alt.github.io/apks-official/">
 
-  <meta name="google-site-verification" content="bVPIXWeqlT4SELtOms_R7E7XQK2X-pMER9moUcxuL-o" />
+<meta name="google-site-verification" content="bVPIXWeqlT4SELtOms_R7E7XQK2X-pMER9moUcxuL-o">
 
-  <link rel="canonical" href="https://saurabhjapan7-alt.github.io/apks-official/">
+<meta property="og:site_name" content="APKs Official">
+<meta property="og:title" content="APKs Official by रफ्तार">
+<meta property="og:description" content="Download Android apps and games.">
+<meta property="og:type" content="website">
 
-  <meta property="og:title" content="APKs Official by रफ्तार">
-  <meta property="og:description" content="Discover Android apps and games at APKs Official.">
-  <meta property="og:site_name" content="APKs Official by रफ्तार">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://saurabhjapan7-alt.github.io/apks-official/">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
 
-  <meta name="theme-color" content="#080d19">
+body {
+  background: #080d19;
+  color: white;
+}
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
+header {
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #202b3d;
+  background: #0c1424;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
 
-    body {
-      background: #080d19;
-      color: #ffffff;
-    }
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 21px;
+  font-weight: bold;
+}
 
-    header {
-      width: 100%;
-      padding: 16px 6%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 15px;
-      background: #0d1525;
-      border-bottom: 1px solid #1d2b40;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
+.logo-icon {
+  background: linear-gradient(135deg,#00d6a0,#15bbd4);
+  color: #07121b;
+  padding: 9px 12px;
+  border-radius: 10px;
+}
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 20px;
-      font-weight: bold;
-      white-space: nowrap;
-    }
+.logo span:last-child {
+  color: #00d6a0;
+}
 
-    .logo {
-      width: 43px;
-      height: 43px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #00d6a0, #15bbd4);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #06121c;
-      font-weight: 900;
-      font-size: 19px;
-    }
+.hero {
+  padding: 48px 6% 30px;
+  text-align: center;
+}
 
-    .brand span {
-      color: #00d6a0;
-    }
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
 
-    .search-box {
-      width: 280px;
-      max-width: 45%;
-    }
+.hero h1 span {
+  color: #00d6a0;
+}
 
-    .search-box input {
-      width: 100%;
-      padding: 12px 16px;
-      border: 1px solid #26374d;
-      border-radius: 25px;
-      outline: none;
-      background: #111d30;
-      color: white;
-      font-size: 14px;
-    }
+.hero p {
+  color: #aab7ca;
+  font-size: 14px;
+  line-height: 1.6;
+}
 
-    nav {
-      padding: 14px 6%;
-      display: flex;
-      gap: 25px;
-      overflow-x: auto;
-      white-space: nowrap;
-      background: #0b1322;
-      border-bottom: 1px solid #1d2b40;
-    }
+.search-box {
+  max-width: 550px;
+  margin: 25px auto 0;
+}
 
-    nav a {
-      color: #b8c6d8;
-      text-decoration: none;
-      font-size: 14px;
-    }
+.search-box input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #26374d;
+  outline: none;
+  background: #111d30;
+  color: white;
+  font-size: 15px;
+}
 
-    nav a:hover {
-      color: #00d6a0;
-    }
+.categories {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 18px 5%;
+  scrollbar-width: none;
+}
 
-    .hero {
-      margin: 28px 6%;
-      padding: 42px 25px;
-      border-radius: 20px;
-      background: linear-gradient(120deg, #102c39, #102039, #12313c);
-      border: 1px solid #1c4c53;
-    }
+.categories button {
+  white-space: nowrap;
+  background: #142238;
+  border: 1px solid #26374d;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+}
 
-    .hero h1 {
-      font-size: 32px;
-      margin-bottom: 12px;
-    }
+.categories button.active,
+.categories button:hover {
+  background: #00b98c;
+  color: #06131a;
+}
 
-    .hero h1 span {
-      color: #00d6a0;
-    }
+.section-title {
+  padding: 15px 5%;
+  font-size: 21px;
+}
 
-    .hero p {
-      color: #c1d1df;
-      line-height: 1.6;
-      max-width: 600px;
-    }
+.apps {
+  padding: 5px 5% 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 18px;
+}
 
-    .hero button {
-      margin-top: 22px;
-      padding: 12px 23px;
-      border: none;
-      border-radius: 25px;
-      background: linear-gradient(90deg, #00d6a0, #15bbd4);
-      color: #06121c;
-      font-weight: bold;
-      cursor: pointer;
-    }
+.app-card {
+  background: #111d30;
+  border: 1px solid #26374d;
+  border-radius: 17px;
+  padding: 18px;
+  transition: 0.2s;
+}
 
-    .section {
-      padding: 10px 6% 30px;
-    }
+.app-card:hover {
+  border-color: #00d6a0;
+  transform: translateY(-3px);
+}
 
-    .section h2 {
-      font-size: 22px;
-      margin-bottom: 18px;
-    }
+.app-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
 
-    .categories {
-      display: flex;
-      gap: 10px;
-      overflow-x: auto;
-      padding-bottom: 15px;
-    }
+.app-icon {
+  width: 65px;
+  height: 65px;
+  border-radius: 15px;
+  background: #080b16;
+  border: 1px solid #5642ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #35d9ff;
+  font-size: 39px;
+  font-weight: 900;
+  font-style: italic;
+  text-shadow: 0 0 5px #35d9ff,
+               0 0 12px #784cff,
+               0 0 22px #784cff;
+  box-shadow: 0 0 12px #503dff;
+  flex-shrink: 0;
+}
 
-    .category {
-      padding: 10px 19px;
-      border-radius: 25px;
-      border: 1px solid #26374d;
-      background: #111d30;
-      color: #dce7f3;
-      cursor: pointer;
-      white-space: nowrap;
-    }
+.app-info h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
 
-    .category.active,
-    .category:hover {
-      background: #00d6a0;
-      color: #06121c;
-      border-color: #00d6a0;
-    }
+.app-info p {
+  color: #9eacc0;
+  font-size: 12px;
+}
 
-    .app-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
-    }
+.app-description {
+  color: #b7c2d2;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 17px 0;
+}
 
-    .app-card {
-      background: #101a2b;
-      border: 1px solid #23334a;
-      border-radius: 17px;
-      padding: 18px;
-      transition: 0.2s;
-    }
+.app-details {
+  color: #8fa1b9;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
 
-    .app-card:hover {
-      transform: translateY(-4px);
-      border-color: #00d6a0;
-    }
+.download-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: linear-gradient(90deg,#00d6a0,#15bbd4);
+  color: #06131a;
+  font-weight: bold;
+  padding: 13px;
+  border-radius: 10px;
+}
 
-    .app-top {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      margin-bottom: 14px;
-    }
+.download-btn:hover {
+  opacity: 0.85;
+}
 
-    .app-icon {
-      width: 58px;
-      height: 58px;
-      border-radius: 14px;
-      background: linear-gradient(135deg, #163c45, #17616a);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 25px;
-      font-weight: bold;
-      color: #00e0ad;
-    }
+footer {
+  text-align: center;
+  padding: 25px 15px;
+  border-top: 1px solid #202b3d;
+  color: #8494aa;
+  font-size: 12px;
+  line-height: 1.8;
+}
 
-    .app-card h3 {
-      font-size: 18px;
-      margin-bottom: 5px;
-    }
-
-    .app-card small {
-      color: #9aacc1;
-    }
-
-    .app-card p {
-      color: #b8c6d8;
-      font-size: 14px;
-      line-height: 1.5;
-      margin: 12px 0 17px;
-    }
-
-    .download-btn {
-      display: block;
-      text-align: center;
-      padding: 11px;
-      border-radius: 25px;
-      background: linear-gradient(90deg, #00d6a0, #15bbd4);
-      color: #06121c;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    .coming {
-      background: #26374d;
-      color: #dce7f3;
-    }
-
-    .empty {
-      display: none;
-      color: #aebed0;
-      padding: 20px 0;
-    }
-
-    footer {
-      margin-top: 30px;
-      padding: 28px 6%;
-      text-align: center;
-      background: #0d1525;
-      border-top: 1px solid #1d2b40;
-      color: #9aacc1;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    footer strong {
-      color: #00d6a0;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        padding: 12px 4%;
-      }
-
-      .brand {
-        font-size: 17px;
-      }
-
-      .logo {
-        width: 39px;
-        height: 39px;
-      }
-
-      .search-box {
-        width: 145px;
-      }
-
-      .search-box input {
-        padding: 10px;
-        font-size: 12px;
-      }
-
-      nav {
-        padding: 13px 4%;
-        gap: 20px;
-      }
-
-      .hero {
-        margin: 20px 4%;
-        padding: 30px 20px;
-      }
-
-      .hero h1 {
-        font-size: 26px;
-      }
-
-      .section {
-        padding-left: 4%;
-        padding-right: 4%;
-      }
-    }
-  </style>
+.no-results {
+  display: none;
+  text-align: center;
+  color: #aab7ca;
+  padding: 30px;
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="brand">
-      <div class="logo">A</div>
-      <div>APKs <span>Official</span></div>
-    </div>
+<header>
+  <div class="logo">
+    <div class="logo-icon">A</div>
+    <div>APKs <span>Official</span></div>
+  </div>
+</header>
 
-    <div class="search-box">
-      <input
-        type="search"
-        id="searchInput"
-        placeholder="Search apps..."
-        oninput="searchApps()"
-      >
-    </div>
-  </header>
+<section class="hero">
+  <h1>Discover <span>Android Apps</span></h1>
+  <p>Download your favourite Android apps and games.</p>
 
-  <nav>
-    <a href="#">Home</a>
-    <a href="#categories">Categories</a>
-    <a href="#apps">Apps & Games</a>
-    <a href="#about">About</a>
-  </nav>
+  <div class="search-box">
+    <input type="search" id="searchInput"
+    placeholder="Search apps and games...">
+  </div>
+</section>
 
-  <section class="hero">
-    <h1>Welcome to <span>APKs Official</span></h1>
-    <p>
-      Discover your favourite Android apps and games.
-      Explore useful tools, entertainment apps and more,
-      all in one place.
-    </p>
-    <button onclick="document.getElementById('apps').scrollIntoView({behavior:'smooth'})">
-      Explore Apps
-    </button>
-  </section>
+<div class="categories">
+  <button class="active" onclick="filterApps('all',this)">All</button>
+  <button onclick="filterApps('apps',this)">Apps</button>
+  <button onclick="filterApps('games',this)">Games</button>
+  <button onclick="filterApps('editing',this)">Editing</button>
+</div>
 
-  <section class="section" id="categories">
-    <h2>Explore Categories</h2>
+<h2 class="section-title">Popular Downloads</h2>
 
-    <div class="categories">
-      <button class="category active" onclick="filterApps('all', this)">All</button>
-      <button class="category" onclick="filterApps('apps', this)">Apps</button>
-      <button class="category" onclick="filterApps('games', this)">Games</button>
-      <button class="category" onclick="filterApps('education', this)">Education</button>
-      <button class="category" onclick="filterApps('tools', this)">Tools</button>
-      <button class="category" onclick="filterApps('entertainment', this)">Entertainment</button>
-    </div>
-  </section>
+<section class="apps" id="appsList">
 
-  <section class="section" id="apps">
-    <h2>Latest Apps & Games</h2>
+  <div class="app-card" data-category="editing">
 
-    <div class="app-grid" id="appGrid">
+    <div class="app-top">
+      <div class="app-icon">F</div>
 
-      <div class="app-card" data-category="apps entertainment">
-        <div class="app-top">
-          <div class="app-icon">F</div>
-          <div>
-            <h3>FIRECUT</h3>
-            <small>Video Editor · Android</small>
-          </div>
-        </div>
-
-        <p>
-          Edit videos with creative tools, effects,
-          transitions and more.
-        </p>
-
-        <a class="download-btn coming" href="javascript:void(0)">
-          Coming Soon
-        </a>
+      <div class="app-info">
+        <h3>FIRECUT</h3>
+        <p>Video Editing App</p>
       </div>
-
     </div>
 
-    <p class="empty" id="emptyMessage">No apps found.</p>
-  </section>
+    <p class="app-description">
+      Create and edit videos with FIRECUT.
+      Explore video editing, audio, text,
+      filters, effects and multiple video ratios.
+    </p>
 
-  <footer id="about">
-    <strong>APKs Official</strong>
-    <p>Discover Apps. Explore Games. Enjoy More.</p>
-    <p>© 2026 APKs Official. All Rights Reserved.</p>
-  </footer>
+    <div class="app-details">
+      Android App • APK • 104 MB
+    </div>
 
-  <script>
-    function searchApps() {
-      const query = document.getElementById("searchInput")
-        .value.toLowerCase();
+    <a class="download-btn"
+    href="https://github.com/saurabhjapan7-alt/apks-official/releases/download/v1.0.0/app-debug.apk">
+      Download APK
+    </a>
 
-      const cards = document.querySelectorAll(".app-card");
-      let visible = 0;
+  </div>
 
-      cards.forEach(card => {
-        const match = card.innerText.toLowerCase().includes(query);
-        card.style.display = match ? "block" : "none";
-        if (match) visible++;
-      });
+</section>
 
-      document.getElementById("emptyMessage").style.display =
-        visible ? "none" : "block";
+<div class="no-results" id="noResults">
+  No apps found.
+</div>
+
+<footer>
+  <p>© 2026 APKs Official by रफ्तार</p>
+  <p>All Rights Reserved.</p>
+</footer>
+
+<script>
+const searchInput = document.getElementById("searchInput");
+const cards = document.querySelectorAll(".app-card");
+const noResults = document.getElementById("noResults");
+
+let selectedCategory = "all";
+
+function showApps() {
+  const search = searchInput.value.toLowerCase();
+  let visible = 0;
+
+  cards.forEach(card => {
+    const text = card.innerText.toLowerCase();
+    const category = card.dataset.category;
+
+    const matchesSearch = text.includes(search);
+    const matchesCategory =
+      selectedCategory === "all" ||
+      category === selectedCategory;
+
+    if (matchesSearch && matchesCategory) {
+      card.style.display = "block";
+      visible++;
+    } else {
+      card.style.display = "none";
     }
+  });
 
-    function filterApps(category, button) {
-      document.querySelectorAll(".category").forEach(btn => {
-        btn.classList.remove("active");
-      });
+  noResults.style.display =
+    visible === 0 ? "block" : "none";
+}
 
-      button.classList.add("active");
+function filterApps(category, button) {
+  selectedCategory = category;
 
-      const cards = document.querySelectorAll(".app-card");
-      let visible = 0;
+  document.querySelectorAll(".categories button")
+    .forEach(btn => btn.classList.remove("active"));
 
-      cards.forEach(card => {
-        const categories = card.dataset.category.split(" ");
-        const match = category === "all" || categories.includes(category);
+  button.classList.add("active");
+  showApps();
+}
 
-        card.style.display = match ? "block" : "none";
-        if (match) visible++;
-      });
-
-      document.getElementById("emptyMessage").style.display =
-        visible ? "none" : "block";
-
-      document.getElementById("searchInput").value = "";
-    }
-  </script>
+searchInput.addEventListener("input", showApps);
+</script>
 
 </body>
 </html>
