@@ -2,106 +2,448 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>APKs Official - Android Apps Store</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
-header{background:#191919;padding:15px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
-.logo{background:#ff8c00;color:#111;padding:9px;border-radius:10px;font-weight:bold;font-size:18px}
-.brand{font-size:21px;font-weight:bold}
-.brand span{color:#ff941f}
-.menu{margin-left:auto;color:#ff941f;font-size:23px}
-main{max-width:850px;margin:auto;padding:20px 15px}
-.hero{background:linear-gradient(130deg,#30200f,#171717 70%);border:1px solid #543414;border-radius:18px;padding:28px 20px;margin-top:10px}
-.hero h1{font-size:30px;margin:0 0 12px}
-.orange{color:#ff941f}
-.hero p{color:#ccc;line-height:1.6}
-.search{width:100%;padding:15px;background:#222;border:1px solid #444;border-radius:12px;color:white;font-size:15px;margin:22px 0}
-.categories{display:flex;gap:10px;overflow-x:auto;padding-bottom:12px}
-.cat{background:#242424;color:white;border:1px solid #444;padding:11px 20px;border-radius:22px;white-space:nowrap}
-.cat.active{background:#ff941f;color:#111;border-color:#ff941f;font-weight:bold}
-h2{font-size:21px;margin-top:28px}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.card{background:#202020;border:1px solid #353535;border-radius:15px;padding:14px}
-.appicon{width:40px;height:40px;border-radius:10px;background:#ff941f;color:#111;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:bold}
-.card h3{margin:13px 0 6px}
-.card p{font-size:13px;color:#aaa;line-height:1.5;min-height:36px}
-.tag{font-size:11px;color:#ffad4b}
-.download{display:block;text-align:center;text-decoration:none;background:#ff941f;color:#111;font-weight:bold;padding:12px;border-radius:9px;margin-top:12px}
-.download.disabled{background:#444;color:#bbb}
-.empty{color:#aaa;text-align:center;padding:30px;display:none}
-footer{text-align:center;padding:30px 15px;color:#888;font-size:13px;margin-top:30px;border-top:1px solid #333}
-@media(min-width:600px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>APKs Official by रफ्तार | Android Apps & Games</title>
+
+  <meta name="description" content="APKs Official by रफ्तार - Download Android apps, games, tools and entertainment apps.">
+  <meta name="application-name" content="APKs Official by रफ्तार">
+  <meta name="author" content="APKs Official by रफ्तार">
+  <meta name="robots" content="index, follow">
+
+  <meta name="google-site-verification" content="bVPIXWeqlT4SELtOms_R7E7XQK2X-pMER9moUcxuL-o" />
+
+  <link rel="canonical" href="https://saurabhjapan7-alt.github.io/apks-official/">
+
+  <meta property="og:title" content="APKs Official by रफ्तार">
+  <meta property="og:description" content="Discover Android apps and games at APKs Official.">
+  <meta property="og:site_name" content="APKs Official by रफ्तार">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saurabhjapan7-alt.github.io/apks-official/">
+
+  <meta name="theme-color" content="#080d19">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #080d19;
+      color: #ffffff;
+    }
+
+    header {
+      width: 100%;
+      padding: 16px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      background: #0d1525;
+      border-bottom: 1px solid #1d2b40;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+
+    .logo {
+      width: 43px;
+      height: 43px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #00d6a0, #15bbd4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #06121c;
+      font-weight: 900;
+      font-size: 19px;
+    }
+
+    .brand span {
+      color: #00d6a0;
+    }
+
+    .search-box {
+      width: 280px;
+      max-width: 45%;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid #26374d;
+      border-radius: 25px;
+      outline: none;
+      background: #111d30;
+      color: white;
+      font-size: 14px;
+    }
+
+    nav {
+      padding: 14px 6%;
+      display: flex;
+      gap: 25px;
+      overflow-x: auto;
+      white-space: nowrap;
+      background: #0b1322;
+      border-bottom: 1px solid #1d2b40;
+    }
+
+    nav a {
+      color: #b8c6d8;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #00d6a0;
+    }
+
+    .hero {
+      margin: 28px 6%;
+      padding: 42px 25px;
+      border-radius: 20px;
+      background: linear-gradient(120deg, #102c39, #102039, #12313c);
+      border: 1px solid #1c4c53;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: #00d6a0;
+    }
+
+    .hero p {
+      color: #c1d1df;
+      line-height: 1.6;
+      max-width: 600px;
+    }
+
+    .hero button {
+      margin-top: 22px;
+      padding: 12px 23px;
+      border: none;
+      border-radius: 25px;
+      background: linear-gradient(90deg, #00d6a0, #15bbd4);
+      color: #06121c;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .section {
+      padding: 10px 6% 30px;
+    }
+
+    .section h2 {
+      font-size: 22px;
+      margin-bottom: 18px;
+    }
+
+    .categories {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 15px;
+    }
+
+    .category {
+      padding: 10px 19px;
+      border-radius: 25px;
+      border: 1px solid #26374d;
+      background: #111d30;
+      color: #dce7f3;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .category.active,
+    .category:hover {
+      background: #00d6a0;
+      color: #06121c;
+      border-color: #00d6a0;
+    }
+
+    .app-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px;
+    }
+
+    .app-card {
+      background: #101a2b;
+      border: 1px solid #23334a;
+      border-radius: 17px;
+      padding: 18px;
+      transition: 0.2s;
+    }
+
+    .app-card:hover {
+      transform: translateY(-4px);
+      border-color: #00d6a0;
+    }
+
+    .app-top {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 14px;
+    }
+
+    .app-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #163c45, #17616a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 25px;
+      font-weight: bold;
+      color: #00e0ad;
+    }
+
+    .app-card h3 {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .app-card small {
+      color: #9aacc1;
+    }
+
+    .app-card p {
+      color: #b8c6d8;
+      font-size: 14px;
+      line-height: 1.5;
+      margin: 12px 0 17px;
+    }
+
+    .download-btn {
+      display: block;
+      text-align: center;
+      padding: 11px;
+      border-radius: 25px;
+      background: linear-gradient(90deg, #00d6a0, #15bbd4);
+      color: #06121c;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .coming {
+      background: #26374d;
+      color: #dce7f3;
+    }
+
+    .empty {
+      display: none;
+      color: #aebed0;
+      padding: 20px 0;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 28px 6%;
+      text-align: center;
+      background: #0d1525;
+      border-top: 1px solid #1d2b40;
+      color: #9aacc1;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    footer strong {
+      color: #00d6a0;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 12px 4%;
+      }
+
+      .brand {
+        font-size: 17px;
+      }
+
+      .logo {
+        width: 39px;
+        height: 39px;
+      }
+
+      .search-box {
+        width: 145px;
+      }
+
+      .search-box input {
+        padding: 10px;
+        font-size: 12px;
+      }
+
+      nav {
+        padding: 13px 4%;
+        gap: 20px;
+      }
+
+      .hero {
+        margin: 20px 4%;
+        padding: 30px 20px;
+      }
+
+      .hero h1 {
+        font-size: 26px;
+      }
+
+      .section {
+        padding-left: 4%;
+        padding-right: 4%;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header>
-<div class="logo">APK</div>
-<div class="brand">APKs <span>Official</span></div>
-<div class="menu">☰</div>
-</header>
 
-<main>
-<section class="hero">
-<h1>Discover <span class="orange">Amazing Apps</span></h1>
-<p>Your Apps. Your World. Discover Android apps and games in one place.</p>
-</section>
+  <header>
+    <div class="brand">
+      <div class="logo">A</div>
+      <div>APKs <span>Official</span></div>
+    </div>
 
-<input class="search" id="search" placeholder="🔍 Search apps and games..." oninput="filterApps()">
+    <div class="search-box">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search apps..."
+        oninput="searchApps()"
+      >
+    </div>
+  </header>
 
-<div class="categories">
-<button class="cat active" onclick="choose('All',this)">All</button>
-<button class="cat" onclick="choose('Apps',this)">Apps</button>
-<button class="cat" onclick="choose('Games',this)">Games</button>
-</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#categories">Categories</a>
+    <a href="#apps">Apps & Games</a>
+    <a href="#about">About</a>
+  </nav>
 
-<h2>🔥 Popular Apps</h2>
+  <section class="hero">
+    <h1>Welcome to <span>APKs Official</span></h1>
+    <p>
+      Discover your favourite Android apps and games.
+      Explore useful tools, entertainment apps and more,
+      all in one place.
+    </p>
+    <button onclick="document.getElementById('apps').scrollIntoView({behavior:'smooth'})">
+      Explore Apps
+    </button>
+  </section>
 
-<div class="cards" id="cards">
-<div class="card" data-category="Apps" data-name="firecut video editor">
-<div class="appicon">F</div>
-<h3>FIRECUT</h3>
-<p>Powerful Android Video Editor.</p>
-<div class="tag">VIDEO EDITOR • APK</div>
-<a class="download disabled" href="javascript:void(0)">Coming Soon</a>
-</div>
-</div>
+  <section class="section" id="categories">
+    <h2>Explore Categories</h2>
 
-<div class="empty" id="empty">No apps found.</div>
+    <div class="categories">
+      <button class="category active" onclick="filterApps('all', this)">All</button>
+      <button class="category" onclick="filterApps('apps', this)">Apps</button>
+      <button class="category" onclick="filterApps('games', this)">Games</button>
+      <button class="category" onclick="filterApps('education', this)">Education</button>
+      <button class="category" onclick="filterApps('tools', this)">Tools</button>
+      <button class="category" onclick="filterApps('entertainment', this)">Entertainment</button>
+    </div>
+  </section>
 
-<footer>
-<strong>APKs Official</strong>
-<p>Your Apps. Your World.</p>
-© 2026 APKs Official. All rights reserved.
-</footer>
-</main>
+  <section class="section" id="apps">
+    <h2>Latest Apps & Games</h2>
 
-<script>
-let current='All';
+    <div class="app-grid" id="appGrid">
 
-function choose(category,button){
-current=category;
-document.querySelectorAll('.cat').forEach(b=>b.classList.remove('active'));
-button.classList.add('active');
-filterApps();
-}
+      <div class="app-card" data-category="apps entertainment">
+        <div class="app-top">
+          <div class="app-icon">F</div>
+          <div>
+            <h3>FIRECUT</h3>
+            <small>Video Editor · Android</small>
+          </div>
+        </div>
 
-function filterApps(){
-let query=document.getElementById('search').value.toLowerCase();
-let cards=document.querySelectorAll('.card');
-let visible=0;
+        <p>
+          Edit videos with creative tools, effects,
+          transitions and more.
+        </p>
 
-cards.forEach(card=>{
-let matchCategory=current==='All'||card.dataset.category===current;
-let matchText=card.dataset.name.includes(query);
-card.style.display=matchCategory&&matchText?'block':'none';
-if(matchCategory&&matchText)visible++;
-});
+        <a class="download-btn coming" href="javascript:void(0)">
+          Coming Soon
+        </a>
+      </div>
 
-document.getElementById('empty').style.display=visible?'none':'block';
-}
-</script>
+    </div>
+
+    <p class="empty" id="emptyMessage">No apps found.</p>
+  </section>
+
+  <footer id="about">
+    <strong>APKs Official</strong>
+    <p>Discover Apps. Explore Games. Enjoy More.</p>
+    <p>© 2026 APKs Official. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function searchApps() {
+      const query = document.getElementById("searchInput")
+        .value.toLowerCase();
+
+      const cards = document.querySelectorAll(".app-card");
+      let visible = 0;
+
+      cards.forEach(card => {
+        const match = card.innerText.toLowerCase().includes(query);
+        card.style.display = match ? "block" : "none";
+        if (match) visible++;
+      });
+
+      document.getElementById("emptyMessage").style.display =
+        visible ? "none" : "block";
+    }
+
+    function filterApps(category, button) {
+      document.querySelectorAll(".category").forEach(btn => {
+        btn.classList.remove("active");
+      });
+
+      button.classList.add("active");
+
+      const cards = document.querySelectorAll(".app-card");
+      let visible = 0;
+
+      cards.forEach(card => {
+        const categories = card.dataset.category.split(" ");
+        const match = category === "all" || categories.includes(category);
+
+        card.style.display = match ? "block" : "none";
+        if (match) visible++;
+      });
+
+      document.getElementById("emptyMessage").style.display =
+        visible ? "none" : "block";
+
+      document.getElementById("searchInput").value = "";
+    }
+  </script>
+
 </body>
 </html>
